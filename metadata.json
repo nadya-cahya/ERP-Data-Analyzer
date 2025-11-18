@@ -1,0 +1,5 @@
+{
+  "name": "ERP Data Analyzer",
+  "description": "An intelligent ERP tool that allows users to upload data from Excel or CSV files and use AI to analyze and ask questions about the data.",
+  "requestFramePermissions": []
+}
